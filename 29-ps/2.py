@@ -13,6 +13,7 @@ def binary(arr,t):
             return
         elif arr[mid]<t:
             hight=mid-1
+
         elif arr[mid]>t:
             low=mid+1
     print(comparision)
